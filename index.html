@@ -1,15 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
 
-  <head>
-    <meta charset="UTF-8">
-    <title>Vozes que importam</title>
-    <link rel="stylesheet" href="./style.css">
-
-  </head>
-    
-  <body>
-  <div class="faixa"></div>
+<div class="faixa"></div>
 
 <header>
   <div class="nav">
@@ -22,6 +12,7 @@
       <a href="#compromissos">Compromissos</a>
       <a href="#temas">Conheça os temas</a>
       <a href="#entrevistas">Entrevistas</a>
+      <a href="#contato">Mensagens e sugestões</a>
     </nav>
   </div>
 </header>
@@ -258,15 +249,96 @@
         construir um espaço em que todos sejam respeitados.
       </p>
 
-      <a class="btn btn-escuro" href="#inicio">
+      <a class="btn btn-escuro" href="#contato">
         VAMOS FAZER A DIFERENÇA
       </a>
 
     </div>
   </section>
 
-</main>
+  <!-- FORMULÁRIO DE MENSAGENS E SUGESTÕES -->
 
+  <section class="contato" id="contato">
+    <div class="contato-in">
+
+      <div class="kicker">
+        Queremos ouvir você
+      </div>
+
+      <h2>
+        Sua voz <span>importa!</span>
+      </h2>
+
+      <p class="contato-desc">
+        Compartilhe suas ideias, opiniões e sugestões
+        para ajudar a construir um ambiente escolar
+        mais acolhedor e respeitoso.
+      </p>
+
+      <form
+        class="formulario"
+        id="form-contato"
+        action="https://formspree.io/f/mvkandkr"
+        method="POST"
+      >
+
+        <label for="nome">
+          Nome (opcional)
+        </label>
+
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Seu nome"
+        >
+
+        <label for="email">
+          E-mail (opcional)
+        </label>
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Seu e-mail"
+        >
+
+        <label for="mensagem">
+          Mensagem ou sugestão
+        </label>
+
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          rows="6"
+          placeholder="Escreva sua mensagem aqui..."
+          required
+        ></textarea>
+
+        <p class="aviso-form">
+          O preenchimento do nome e do e-mail é opcional.
+          Evite compartilhar informações pessoais ou sensíveis.
+          Este espaço é destinado a mensagens e sugestões
+          sobre o projeto.
+        </p>
+
+        <button type="submit" class="btn-enviar">
+          ENVIAR MENSAGEM
+        </button>
+
+        <p
+          id="status-form"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+      </form>
+
+    </div>
+  </section>
+
+</main>
 
 <footer>
   <div class="footer-conteudo">
@@ -289,7 +361,3 @@
 
   </div>
 </footer>
-    
-  </body>
-  
-</html>
