@@ -1,8 +1,4 @@
 
-/* ========================================
-   CORES E CONFIGURAÇÕES GERAIS
-======================================== */
-
 :root {
   --roxo: #21152f;
   --lilas: #241a31;
@@ -35,11 +31,6 @@ body {
   color: #ffffff;
 }
 
-
-/* ========================================
-   FAIXA COLORIDA
-======================================== */
-
 .faixa {
   height: 8px;
   background: linear-gradient(
@@ -50,11 +41,6 @@ body {
     #48a34e 75%
   );
 }
-
-
-/* ========================================
-   CABEÇALHO E NAVEGAÇÃO
-======================================== */
 
 header {
   background: #17111f;
@@ -103,18 +89,12 @@ nav a:hover {
   color: var(--amarelo);
 }
 
-
-/* ========================================
-   SEÇÃO PRINCIPAL
-======================================== */
-
 .hero {
   background: linear-gradient(
     135deg,
     #21152f 0%,
     #120c1c 100%
   );
-
   color: white;
 }
 
@@ -159,11 +139,6 @@ h1 span {
   margin-bottom: 28px;
 }
 
-
-/* ========================================
-   BOTÕES PRINCIPAIS
-======================================== */
-
 .btn {
   display: inline-block;
   padding: 14px 22px;
@@ -184,11 +159,6 @@ h1 span {
   color: #ffffff;
 }
 
-
-/* ========================================
-   LOGO PRINCIPAL
-======================================== */
-
 .arte {
   width: min(100%, 440px);
   aspect-ratio: 1;
@@ -196,7 +166,6 @@ h1 span {
   background: #050505;
   border-radius: 50%;
   overflow: hidden;
-
   box-shadow:
     0 0 0 12px #ffffff12,
     0 25px 65px #0005;
@@ -208,11 +177,6 @@ h1 span {
   object-fit: contain;
   display: block;
 }
-
-
-/* ========================================
-   SOBRE O PROJETO
-======================================== */
 
 .intro {
   max-width: 900px;
@@ -242,11 +206,6 @@ h1 span {
   color: #bdb2c9;
   font-size: 1.08rem;
 }
-
-
-/* ========================================
-   COMPROMISSOS
-======================================== */
 
 .manifesto {
   background: #1b1425;
@@ -315,11 +274,6 @@ h1 span {
   margin: 0;
 }
 
-
-/* ========================================
-   TEMAS ABORDADOS
-======================================== */
-
 .temas {
   max-width: 1120px;
   margin: auto;
@@ -376,18 +330,12 @@ h1 span {
   color: #bdb2c9;
 }
 
-
-/* ========================================
-   ENTREVISTAS
-======================================== */
-
 .entrevistas {
   background: linear-gradient(
     135deg,
     #241331,
     #120d1b
   );
-
   padding: 85px 24px;
   text-align: center;
   border-top: 1px solid #382846;
@@ -432,15 +380,9 @@ h1 span {
   background: #ffdc3e;
   color: #21152f;
   transform: translateY(-3px);
-
   box-shadow:
     0 10px 30px rgba(230, 45, 145, 0.27);
 }
-
-
-/* ========================================
-   CHAMADA PARA AÇÃO
-======================================== */
 
 .cta {
   background: #ffdc3e;
@@ -464,18 +406,12 @@ h1 span {
   max-width: 650px;
 }
 
-
-/* ========================================
-   MENSAGENS E SUGESTÕES
-======================================== */
-
 .contato {
   background: linear-gradient(
     135deg,
     #21152f,
     #100d16
   );
-
   padding: 85px 24px;
   border-top: 1px solid #382846;
 }
@@ -602,11 +538,6 @@ h1 span {
   display: none;
 }
 
-
-/* ========================================
-   RODAPÉ
-======================================== */
-
 footer {
   background: #09070d;
   color: #d7cde0;
@@ -633,24 +564,17 @@ footer strong {
   margin: 0;
 }
 
-
-/* ========================================
-   BOTÃO DO INSTAGRAM
-======================================== */
-
 .btn-instagram {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-
   background: linear-gradient(
     135deg,
     #833ab4,
     #e1306c,
     #fd1d1d
   );
-
   color: #ffffff;
   padding: 14px 26px;
   border-radius: 10px;
@@ -667,18 +591,11 @@ footer strong {
 
 .btn-instagram:hover {
   transform: translateY(-3px);
-
   box-shadow:
     0 8px 25px rgba(225, 48, 108, 0.35);
 }
 
-
-/* ========================================
-   RESPONSIVIDADE — TABLETS E CELULARES
-======================================== */
-
 @media (max-width: 760px) {
-
   html {
     scroll-padding-top: 170px;
   }
@@ -729,16 +646,9 @@ footer strong {
   .formulario {
     padding: 22px;
   }
-
 }
 
-
-/* ========================================
-   RESPONSIVIDADE — TELAS MENORES
-======================================== */
-
 @media (max-width: 600px) {
-
   .entrevistas {
     padding: 65px 20px;
   }
@@ -754,5 +664,381 @@ footer strong {
     box-sizing: border-box;
     padding: 14px 20px;
   }
+}
 
+.card-interativo {
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-interativo > p {
+  flex: 1;
+}
+
+.saiba-mais {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 22px;
+  padding: 12px 0 0;
+  background: transparent;
+  border: none;
+  border-top: 1px solid #ffffff15;
+  color: #c69aff;
+  font-family: inherit;
+  font-size: .85rem;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.saiba-mais span {
+  font-size: 1.3rem;
+  transition: .3s ease;
+}
+
+.card-interativo:hover .saiba-mais {
+  color: #ffdc3e;
+}
+
+.card-interativo:hover .saiba-mais span {
+  transform: translate(3px, -3px);
+}
+
+.saiba-mais:focus-visible {
+  outline: 2px solid #c69aff;
+  outline-offset: 5px;
+}
+
+.card-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 24px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.card-overlay[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-overlay::backdrop {
+  background: rgba(5, 3, 10, .78);
+  backdrop-filter: blur(5px);
+}
+
+.card-expandido {
+  --cor-card: #e62d91;
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: #2a2036;
+  color: #ffffff;
+  padding: 45px;
+  border: 1px solid #49365c;
+  border-top: 6px solid var(--cor-card);
+  border-radius: 14px;
+  box-shadow: 0 25px 80px #00000090;
+  scrollbar-width: thin;
+  scrollbar-color: #7045a0 #21192c;
+}
+
+.card-expandido .num {
+  color: var(--cor-card);
+  font-size: .85rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  padding-right: 40px;
+}
+
+.card-expandido h3 {
+  color: #ffffff;
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  line-height: 1.2;
+  margin: 0 0 25px;
+}
+
+.card-expandido p {
+  color: #ded4e8;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  margin: 0 0 20px;
+}
+
+.card-expandido p:last-child {
+  margin-bottom: 0;
+}
+
+.fechar-card {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff10;
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.fechar-card:hover {
+  background: var(--cor-card);
+  color: #100d16;
+  transform: rotate(90deg);
+}
+
+body.card-aberto {
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .card-overlay {
+    padding: 16px;
+  }
+
+  .card-expandido {
+    padding: 30px 22px;
+    max-height: 85dvh;
+  }
+
+  .card-expandido p {
+    font-size: .98rem;
+    line-height: 1.7;
+  }
+
+  .card-expandido .num {
+    font-size: .75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-interativo,
+  .saiba-mais,
+  .fechar-card {
+    transition: none;
+  }
+}
+
+.intro {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: #100d16;
+  overflow: hidden;
+}
+
+.mural-escola {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1.1fr)
+    minmax(0, 1.1fr)
+    minmax(0, 1fr);
+  grid-template-rows:
+    120px
+    minmax(260px, auto)
+    120px;
+  grid-template-areas:
+    "foto1 foto3 foto4 foto5"
+    "foto1 texto texto foto5"
+    "foto2 foto7 foto8 foto6";
+  gap: 6px;
+  width: 100%;
+  background: #100d16;
+}
+
+.foto-escola {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.70;
+  border-radius: 0;
+}
+
+.foto-1 {
+  grid-area: foto1;
+}
+
+.foto-2 {
+  grid-area: foto2;
+}
+
+.foto-3 {
+  grid-area: foto3;
+}
+
+.foto-4 {
+  grid-area: foto4;
+}
+
+.foto-5 {
+  grid-area: foto5;
+}
+
+.foto-6 {
+  grid-area: foto6;
+}
+
+.foto-7 {
+  grid-area: foto7;
+}
+
+.foto-8 {
+  grid-area: foto8;
+}
+
+.intro-texto {
+  grid-area: texto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #100d16;
+  padding: 45px 35px;
+  text-align: center;
+}
+
+.intro-texto h2 {
+  color: #ffffff;
+}
+
+.intro-texto p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #bdb2c9;
+}
+
+@media (max-width: 760px) {
+  .mural-escola {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    grid-template-rows:
+      110px
+      110px
+      auto
+      110px
+      110px;
+    grid-template-areas:
+      "foto1 foto3"
+      "foto2 foto4"
+      "texto texto"
+      "foto5 foto7"
+      "foto6 foto8";
+    gap: 4px;
+  }
+
+  .intro-texto {
+    padding: 45px 24px;
+  }
+
+  .intro-texto h2 {
+    font-size: 2rem;
+  }
+
+  .intro-texto p {
+    font-size: 1rem;
+  }
+}
+
+.foto-escola {
+  object-fit: cover;
+  object-position: center;
+}
+
+.foto-2,
+.foto-4,
+.foto-6,
+.foto-7,
+.foto-8 {
+  object-position: center 15%;
+}
+
+.tema-interativo {
+  cursor: pointer;
+  position: relative;
+}
+
+.tema-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tema-info > p {
+  flex: 1;
+}
+
+.tema-interativo .saiba-mais {
+  margin-top: 18px;
+}
+
+.tema-interativo:hover .saiba-mais {
+  color: #ffdc3e;
+}
+
+.tema-interativo:hover .saiba-mais span {
+  transform: translate(3px, -3px);
+}
+
+.tema-interativo:hover .icone {
+  background: #c69aff;
+  color: #21152f;
+}
+
+.tema-interativo .icone {
+  transition: .3s ease;
+}
+
+.card-expandido h4 {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  margin: 26px 0 10px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff15;
+}
+
+.card-expandido .topico-identificar {
+  color: #c69aff;
+}
+
+.card-expandido .topico-consequencias {
+  color: #ffdc3e;
+}
+
+.card-expandido .topico-agir {
+  color: #65cf8a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tema-interativo,
+  .tema-interativo .icone {
+    transition: none;
+  }
 }
